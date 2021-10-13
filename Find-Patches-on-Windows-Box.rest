@@ -1,6 +1,3 @@
-# Find Windows Patches 
-# Wallah! 
-
 `$session = [activator]::CreateInstance([type]::GetTypeFromProgID('Microsoft.Update.Session'))`
                               `$us = $session.CreateUpdateSearcher()`
                               `$qtd = $us.GetTotalHistoryCount()`
